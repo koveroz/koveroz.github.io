@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Koveroz — веб-разработчик. Сайты для бизнеса и брендов</title>
-<meta name="description" content="Koveroz проектирует и разрабатывает современные сайты для компаний, брендов и личных проектов: от первой идеи до запуска.">
+<title>Koveroz — создаю сайты</title>
+<meta name="description" content="Веб-разработчик Koveroz. Сайты для бизнеса, брендов и личных проектов: пишу код сам, без конструкторов. Демо — бесплатно.">
 <meta name="author" content="Koveroz">
-<meta name="theme-color" content="#08090B">
+<meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://koveroz.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="logo.jpg" type="image/jpeg" sizes="any">
@@ -14,8 +14,8 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Koveroz">
-<meta property="og:title" content="Koveroz — веб-разработчик">
-<meta property="og:description" content="Современные сайты для бизнеса, брендов и личных проектов. От первой идеи до запуска.">
+<meta property="og:title" content="Koveroz — создаю сайты">
+<meta property="og:description" content="Сайты для бизнеса, брендов и личных проектов. Пишу код сам, демо — бесплатно.">
 <meta property="og:url" content="https://koveroz.github.io/">
 <meta property="og:image" content="https://koveroz.github.io/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,8 +23,6 @@
 <meta property="og:locale" content="ru_RU">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Koveroz — веб-разработчик">
-<meta name="twitter:description" content="Современные сайты для бизнеса, брендов и личных проектов.">
 <meta name="twitter:image" content="https://koveroz.github.io/og.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,276 +31,168 @@
 <link rel="stylesheet" href="assets/style.css">
 <script>
   document.documentElement.classList.add('js');
-  try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('kv_lang');if(l==='en'){document.documentElement.lang='en'}}catch(e){}
+  try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('kv_lang');if(l==='en')document.documentElement.lang='en'}catch(e){}
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro');
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Koveroz","jobTitle":"Web developer","url":"https://koveroz.github.io/","image":"https://koveroz.github.io/logo.jpg","sameAs":["https://github.com/koveroz","https://t.me/Koveroz","https://instagram.com/koverozz"],"knowsAbout":["Web development","UI/UX design","JavaScript","three.js"]}
+{"@context":"https://schema.org","@type":"Person","name":"Koveroz","jobTitle":"Web developer","url":"https://koveroz.github.io/","image":"https://koveroz.github.io/logo.jpg","sameAs":["https://github.com/koveroz","https://t.me/Koveroz","https://instagram.com/koverozz"]}
 </script>
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Перейти к содержанию</a>
+<a class="skip" href="#main" data-t="skip">Перейти к содержанию</a>
 
 <header class="nav" id="nav">
-  <div class="wrap">
+  <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="Koveroz">
-      <svg class="brand-k" viewBox="30 34 92 82" aria-hidden="true"><path d="M39.6 88.5 L40.6 88.4 L45.4 82.5 L49.2 80.0 L71.4 73.4 L82.0 63.1 L92.4 62.8 L112.4 42.0 L85.5 41.9 L60.2 67.8 L59.2 67.0 L59.0 42.1 L47.1 42.0 L39.5 50.4 Z" fill="currentColor"/><path d="M108.6 107.9 L79.0 77.2 L79.2 76.0 L88.6 66.8 L88.4 65.4 L83.6 66.0 L73.1 76.0 L50.1 83.1 L45.1 88.0 L39.6 97.5 L39.5 106.9 L40.4 108.4 L59.0 108.1 L59.4 87.0 L60.4 85.8 L62.2 85.4 L85.8 108.4 L107.9 108.5 Z" fill="currentColor"/></svg>
-      Koveroz
+      <svg viewBox="36 38 80 74" aria-hidden="true"><use href="#k-top"/><use href="#k-bot"/></svg>
+      <span>Koveroz</span>
     </a>
-    <nav class="nav-links" aria-label="Основное меню" data-i18n-aria="nav.menu">
-      <a href="#top" data-nav="top" data-i18n="nav.home">Главная</a>
-      <a href="#works" data-nav="works" data-i18n="nav.works">Работы</a>
-      <a href="#services" data-nav="services" data-i18n="nav.services">Услуги</a>
-      <a href="#about" data-nav="about" data-i18n="nav.about">Обо мне</a>
-      <a href="#contact" data-nav="contact" data-i18n="nav.contact">Контакты</a>
+    <nav class="links" aria-label="Разделы">
+      <a href="#what" data-t="nav.what">Что делаю</a>
+      <a href="#how" data-t="nav.how">Как работаю</a>
+      <a href="#contact" data-t="nav.contact">Контакты</a>
     </nav>
-    <div class="lang" role="group" aria-label="Язык сайта" data-i18n-aria="nav.lang">
+    <div class="lang" role="group" aria-label="Язык / Language">
       <button type="button" data-lang="ru" aria-pressed="true">RU</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
-    <a class="btn btn-primary btn-sm nav-cta magnetic" href="#contact" data-i18n="nav.cta">Обсудить проект</a>
-    <button class="burger" type="button" id="burger" aria-controls="sheet" aria-expanded="false" aria-label="Меню" data-i18n-aria="nav.menu"><span></span></button>
+    <a class="btn solid sm nav-cta" href="#contact" data-t="nav.cta">Написать</a>
   </div>
 </header>
 
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Меню" data-i18n-aria="nav.menu" hidden>
-  <div class="sheet-top">
-    <span class="brand">Koveroz</span>
-    <button class="sheet-close" type="button" id="sheetClose" aria-label="Закрыть меню" data-i18n-aria="nav.close">
-      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg>
-    </button>
-  </div>
-  <nav aria-label="Меню" data-i18n-aria="nav.menu">
-    <a href="#top" data-i18n="nav.home">Главная</a>
-    <a href="#works" data-i18n="nav.works">Работы</a>
-    <a href="#services" data-i18n="nav.services">Услуги</a>
-    <a href="#about" data-i18n="nav.about">Обо мне</a>
-    <a href="#contact" data-i18n="nav.contact">Контакты</a>
-  </nav>
-  <div class="sheet-foot">
-    <div class="lang" role="group" aria-label="Язык сайта" data-i18n-aria="nav.lang">
-      <button type="button" data-lang="ru" aria-pressed="true">RU</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-    </div>
-    <a class="btn btn-primary" href="#contact" data-i18n="nav.cta">Обсудить проект</a>
-  </div>
-</div>
-
 <main id="main">
-
-  <!-- ПЕРВЫЙ ЭКРАН -->
-  <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="wrap">
-      <div>
-        <p class="status hero-in"><i aria-hidden="true"></i><span data-i18n="hero.status">Открыт для новых проектов</span></p>
-        <h1 class="hero-in" id="hero-title" data-i18n="hero.title">Создаю сайты, которые выделяют ваш бизнес.</h1>
-        <p class="hero-sub hero-in" data-i18n="hero.sub">Разрабатываю современные сайты для бизнеса, брендов и амбициозных проектов. От первой идеи до полноценного запуска.</p>
-        <div class="hero-cta hero-in">
-          <a class="btn btn-primary magnetic" href="#works"><span data-i18n="hero.cta1">Смотреть работы</span></a>
-          <a class="btn btn-ghost magnetic" href="#contact"><span data-i18n="hero.cta2">Начать проект</span><svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a>
+  <section class="hero" id="top">
+    <div class="wrap hero-in">
+      <div class="hero-l">
+        <h1 class="title">
+          <span class="tl"><span class="li" data-t="hero.l1">Создаю</span></span>
+          <span class="tl"><span class="li" data-t="hero.l2">сайты.</span></span>
+        </h1>
+        <p class="sub" data-t="hero.sub">Для бизнеса, брендов и личных проектов. Пишу код сам, поэтому сайт получается быстрым и не похожим на шаблон.</p>
+        <div class="actions">
+          <a class="btn solid" href="#contact" data-t="hero.cta">Обсудить проект</a>
+          <a class="btn line wa-link" href="https://wa.me/77028069558" target="_blank" rel="noopener" data-t="hero.wa">Написать в WhatsApp</a>
         </div>
-        <ul class="hero-tags hero-in" id="heroTags" aria-label="Направления">
-          <li class="chip">Веб-разработка</li><li class="chip">UI/UX-дизайн</li><li class="chip">Интерактив и 3D</li>
-        </ul>
       </div>
 
       <div class="mark" id="mark" aria-hidden="true">
-        <div class="ring"></div>
         <svg viewBox="30 34 92 82" id="ksvg">
           <defs>
-            <filter id="kglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <!-- K обведена с аватарки: две половинки по линии разреза -->
+            <path id="k-top" d="M39.6 88.5 L40.6 88.4 L45.4 82.5 L49.2 80.0 L71.4 73.4 L82.0 63.1 L92.4 62.8 L112.4 42.0 L85.5 41.9 L60.2 67.8 L59.2 67.0 L59.0 42.1 L47.1 42.0 L39.5 50.4 Z"/>
+            <path id="k-bot" d="M108.6 107.9 L79.0 77.2 L79.2 76.0 L88.6 66.8 L88.4 65.4 L83.6 66.0 L73.1 76.0 L50.1 83.1 L45.1 88.0 L39.6 97.5 L39.5 106.9 L40.4 108.4 L59.0 108.1 L59.4 87.0 L60.4 85.8 L62.2 85.4 L85.8 108.4 L107.9 108.5 Z"/>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
-          <!-- K обведена с аватара: две половинки по линии разреза -->
-          <path class="k-top" d="M39.6 88.5 L40.6 88.4 L45.4 82.5 L49.2 80.0 L71.4 73.4 L82.0 63.1 L92.4 62.8 L112.4 42.0 L85.5 41.9 L60.2 67.8 L59.2 67.0 L59.0 42.1 L47.1 42.0 L39.5 50.4 Z" fill="#F5F5F5"/>
-          <path class="k-bot" d="M108.6 107.9 L79.0 77.2 L79.2 76.0 L88.6 66.8 L88.4 65.4 L83.6 66.0 L73.1 76.0 L50.1 83.1 L45.1 88.0 L39.6 97.5 L39.5 106.9 L40.4 108.4 L59.0 108.1 L59.4 87.0 L60.4 85.8 L62.2 85.4 L85.8 108.4 L107.9 108.5 Z" fill="#F5F5F5"/>
-          <path class="k-glint" d="M39.6 92.6 L45.2 85.3 L49.6 81.6 L72.2 74.8 L82.8 64.6 L88.6 64.4 L93.5 62.6" fill="none" stroke="#A9C8FF" stroke-width="1.2" stroke-linecap="round" filter="url(#kglow)"/>
+          <use class="k-top" href="#k-top" fill="#fff"/>
+          <use class="k-bot" href="#k-bot" fill="#fff"/>
+          <path class="k-glint" d="M39.6 92.6 L45.2 85.3 L49.6 81.6 L72.2 74.8 L82.8 64.6 L88.6 64.4 L93.5 62.6" fill="none" stroke="#fff" stroke-width="1.1" stroke-linecap="round" filter="url(#glow)"/>
         </svg>
       </div>
     </div>
   </section>
 
-  <!-- РАБОТЫ -->
-  <section class="sec" id="works" aria-labelledby="works-title">
+  <section class="block" id="what">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <h2 class="h2" id="works-title" data-i18n="works.title">Избранные работы</h2>
-        <p class="lead" data-i18n="works.lead">Каждый сайт собираю с нуля под задачу компании. Проекты ниже можно открыть и попробовать.</p>
+      <div class="head">
+        <h2 data-t="what.h">Что делаю</h2>
+        <p class="lead" data-t="what.lead">Нажмите на строку — она подставится в заявку.</p>
       </div>
-      <div id="worksList"></div>
-      <div class="next">
-        <div>
-          <h3 data-i18n="works.nextTitle">Здесь может быть ваш проект</h3>
-          <p data-i18n="works.nextText">Расскажите, что нужно, и я предложу структуру, сроки и стоимость.</p>
-        </div>
-        <a class="btn btn-ghost" href="#contact"><span data-i18n="works.nextBtn">Обсудить проект</span><svg class="arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a>
-      </div>
+      <ul class="rows" id="whatList"></ul>
     </div>
   </section>
 
-  <!-- УСЛУГИ -->
-  <section class="sec" id="services" aria-labelledby="services-title">
+  <section class="block" id="why">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <h2 class="h2" id="services-title" data-i18n="services.title">Что я делаю</h2>
-        <p class="lead" data-i18n="services.lead">Сайты для компаний из любой сферы: медицина, строительство, торговля, образование, услуги, технологии и личные бренды.</p>
-      </div>
-      <ul class="services" id="servicesList"></ul>
+      <h2 data-t="why.h">Почему со мной просто</h2>
+      <div class="why" id="whyList"></div>
     </div>
   </section>
 
-  <!-- ОБО МНЕ -->
-  <section class="sec tight" id="about" aria-labelledby="about-title">
+  <section class="block" id="how">
     <div class="wrap">
-      <div class="sec-head solo reveal">
-        <h2 class="h2" id="about-title" data-i18n="about.title">Обо мне</h2>
-      </div>
-      <div class="about">
-        <p class="about-lead" id="aboutLead">Я Koveroz, независимый веб-разработчик. Делаю сайты сам: от первого наброска до запуска.</p>
-        <div class="about-body">
-          <div id="aboutText"></div>
-          <ul class="facts" id="aboutFacts"></ul>
-        </div>
-      </div>
+      <h2 data-t="how.h">Как это происходит</h2>
+      <ol class="steps" id="howList"></ol>
     </div>
   </section>
 
-  <!-- НАВЫКИ -->
-  <section class="sec tight joined" id="skills" aria-labelledby="skills-title">
+  <section class="contact" id="contact">
     <div class="wrap">
-      <div class="sec-head solo reveal">
-        <h2 class="h2 sm" id="skills-title" data-i18n="skills.title">Навыки и инструменты</h2>
-      </div>
-      <div class="skills" id="skillsList"></div>
-    </div>
-  </section>
+      <h2 class="big" data-t="contact.h">Напишите мне</h2>
+      <p class="say" data-t="contact.say">Расскажите о задаче — отвечу в течение дня и предложу, как может выглядеть ваш сайт.</p>
 
-  <!-- ПРОЦЕСС -->
-  <section class="sec tight" id="process" aria-labelledby="process-title">
-    <div class="wrap">
-      <div class="sec-head solo reveal">
-        <h2 class="h2" id="process-title" data-i18n="process.title">Как я работаю</h2>
-      </div>
-      <ol class="steps" id="stepsList"></ol>
-    </div>
-  </section>
-
-  <!-- ПОЧЕМУ -->
-  <section class="sec tight" id="why" aria-labelledby="why-title">
-    <div class="wrap">
-      <div class="sec-head solo reveal">
-        <h2 class="h2" id="why-title" data-i18n="why.title">Почему со мной удобно</h2>
-      </div>
-      <ul class="why" id="whyList"></ul>
-    </div>
-  </section>
-
-  <!-- КОНТАКТЫ -->
-  <section class="sec" id="contact" aria-labelledby="contact-title">
-    <div class="wrap contact">
-      <div>
-        <h2 class="h2 reveal" id="contact-title" data-i18n="contact.title">Расскажите о проекте</h2>
-        <p class="lead" data-i18n="contact.lead">Опишите задачу в паре предложений. Отвечу в течение дня и предложу следующий шаг.</p>
-        <div class="direct">
-          <p data-i18n="contact.direct">Или напишите напрямую</p>
-          <ul class="direct-list" id="directList"></ul>
-        </div>
-      </div>
-
-      <div class="form-card" id="formCard">
-        <form class="form" id="form" novalidate>
-          <div class="field" data-f="name">
-            <label for="f-name" data-i18n="contact.f.name">Имя</label>
-            <input class="inp" id="f-name" name="name" type="text" autocomplete="name" required maxlength="80" data-i18n-ph="contact.f.namePh" aria-describedby="e-name">
-            <p class="f-err" id="e-name" aria-live="polite"></p>
-          </div>
-          <div class="field" data-f="email">
-            <label for="f-email" id="l-email">Email</label>
-            <input class="inp" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" data-i18n-ph="contact.f.emailPh" aria-describedby="e-email">
-            <p class="f-err" id="e-email" aria-live="polite"></p>
-          </div>
-          <div class="field" data-f="company">
-            <label for="f-company"><span data-i18n="contact.f.company">Компания или проект</span> <small>(<span data-i18n="contact.f.opt">необязательно</span>)</small></label>
-            <input class="inp" id="f-company" name="company" type="text" autocomplete="organization" maxlength="120" data-i18n-ph="contact.f.companyPh">
-          </div>
-          <div class="field" data-f="type">
-            <label for="f-type" data-i18n="contact.f.type">Тип проекта</label>
-            <select class="inp" id="f-type" name="type" required aria-describedby="e-type"></select>
-            <p class="f-err" id="e-type" aria-live="polite"></p>
-          </div>
-          <div class="field full" data-f="budget">
-            <label for="f-budget"><span data-i18n="contact.f.budget">Бюджет</span> <small>(<span data-i18n="contact.f.opt">необязательно</span>)</small></label>
-            <select class="inp" id="f-budget" name="budget"></select>
-          </div>
-          <fieldset class="field full" data-f="method">
-            <legend data-i18n="contact.f.method">Как с вами связаться</legend>
-            <div class="seg" id="methods">
-              <label><input type="radio" name="method" value="whatsapp" checked><span data-i18n="contact.f.methods.whatsapp">WhatsApp</span></label>
-              <label><input type="radio" name="method" value="telegram"><span data-i18n="contact.f.methods.telegram">Telegram</span></label>
-              <label><input type="radio" name="method" value="email"><span data-i18n="contact.f.methods.email">Email</span></label>
+      <div class="cgrid">
+        <div class="formbox" id="formBox">
+          <form id="form" novalidate>
+            <div class="field" data-f="name">
+              <label for="f-name" data-t="contact.name">Имя</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required data-ph="contact.namePh" aria-describedby="e-name">
+              <p class="err" id="e-name" aria-live="polite"></p>
             </div>
-          </fieldset>
-          <div class="field full" data-f="contact" id="contactField">
-            <label for="f-contact" id="l-contact">Номер WhatsApp</label>
-            <input class="inp" id="f-contact" name="contact" type="tel" autocomplete="tel" maxlength="60" aria-describedby="e-contact">
-            <p class="f-err" id="e-contact" aria-live="polite"></p>
+            <div class="field" data-f="reach">
+              <label for="f-reach" data-t="contact.reach">Как с вами связаться</label>
+              <input id="f-reach" name="reach" type="text" autocomplete="tel" maxlength="120" required data-ph="contact.reachPh" aria-describedby="e-reach">
+              <p class="err" id="e-reach" aria-live="polite"></p>
+            </div>
+            <fieldset class="field" data-f="type">
+              <legend data-t="contact.type">Что нужно</legend>
+              <div class="chips" id="chips"></div>
+              <p class="err" id="e-type" aria-live="polite"></p>
+            </fieldset>
+            <div class="field" data-f="msg">
+              <label for="f-msg"><span data-t="contact.msg">О проекте</span> <span class="opt" data-t="contact.optional">необязательно</span></label>
+              <textarea id="f-msg" name="msg" rows="3" maxlength="3000" data-ph="contact.msgPh"></textarea>
+            </div>
+            <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="alert" id="alert" role="alert" hidden>
+              <p data-t="contact.fail">Не получилось отправить.</p>
+              <a class="btn line sm" id="alertWa" href="#" target="_blank" rel="noopener" data-t="contact.failBtn">Открыть WhatsApp</a>
+            </div>
+            <div class="submit">
+              <button class="btn solid" id="send" type="submit"><span class="send-l" data-t="contact.send">Отправить заявку</span><span class="spin" aria-hidden="true"></span></button>
+              <p class="note" data-t="contact.note">Отвечу в течение дня.</p>
+            </div>
+          </form>
+          <div class="done" id="done" tabindex="-1" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3 data-t="contact.doneH">Заявка отправлена</h3>
+            <p data-t="contact.doneP">Спасибо! Напишу вам в течение дня.</p>
+            <button class="btn line sm" type="button" id="again" data-t="contact.again">Отправить ещё одну</button>
           </div>
-          <div class="field full" data-f="msg">
-            <label for="f-msg" data-i18n="contact.f.msg">Описание проекта</label>
-            <textarea class="inp" id="f-msg" name="msg" required maxlength="3000" data-i18n-ph="contact.f.msgPh" aria-describedby="e-msg"></textarea>
-            <p class="f-err" id="e-msg" aria-live="polite"></p>
-          </div>
-          <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="form-alert" id="formAlert" role="alert">
-            <p data-i18n="contact.fail">Не получилось отправить заявку. Попробуйте ещё раз или отправьте её в WhatsApp.</p>
-            <a class="btn btn-sm btn-ghost" id="alertWa" href="#" target="_blank" rel="noopener" data-i18n="contact.failBtn">Отправить в WhatsApp</a>
-          </div>
-          <div class="form-foot">
-            <button class="btn btn-accent magnetic" type="submit" id="submitBtn"><span id="submitLabel">Отправить заявку</span></button>
-            <p class="form-note" id="formNote" hidden></p>
-          </div>
-        </form>
-        <div class="done" id="done" tabindex="-1">
-          <div class="done-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-          <h3 data-i18n="contact.ok.title">Заявка отправлена</h3>
-          <p data-i18n="contact.ok.text">Спасибо! Отвечу в течение дня выбранным способом.</p>
-          <button class="btn btn-ghost btn-sm" type="button" id="again" data-i18n="contact.ok.again">Отправить ещё одну</button>
         </div>
-        <noscript><p class="lead">WhatsApp: <a href="https://wa.me/77028069558">+7 702 806 9558</a></p></noscript>
+
+        <div class="direct">
+          <p class="dlabel" data-t="contact.direct">Или напрямую</p>
+          <a class="dl wa-link" href="https://wa.me/77028069558" target="_blank" rel="noopener">
+            <span><small>WhatsApp</small><span class="big2">+7 702 806 9558</span></span>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+          </a>
+          <a class="dl" href="https://t.me/Koveroz" target="_blank" rel="noopener">
+            <span><small>Telegram</small><span class="big2">@Koveroz</span></span>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4z"/></svg>
+          </a>
+          <a class="dl" href="https://instagram.com/koverozz" target="_blank" rel="noopener">
+            <span><small>Instagram</small><span class="big2">@koverozz</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+          </a>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a class="brand" href="#top">Koveroz</a>
-        <p data-i18n="footer.desc">Независимый веб-разработчик. Сайты для бизнеса, брендов и личных проектов.</p>
-      </div>
-      <div>
-        <h4 data-i18n="footer.nav">Разделы</h4>
-        <ul>
-          <li><a href="#works" data-i18n="nav.works">Работы</a></li>
-          <li><a href="#services" data-i18n="nav.services">Услуги</a></li>
-          <li><a href="#about" data-i18n="nav.about">Обо мне</a></li>
-          <li><a href="#contact" data-i18n="nav.contact">Контакты</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 data-i18n="footer.contacts">Связь</h4>
-        <ul id="footContacts"></ul>
-      </div>
-      <a class="to-top" href="#top" aria-label="Наверх" data-i18n-aria="footer.top"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 15V3M4 8l5-5 5 5"/></svg></a>
-    </div>
-    <div class="foot-bottom">
-      <span>© <span id="year">2026</span> Koveroz</span>
-      <span data-i18n="footer.rights">Все работы сделаны вручную.</span>
-    </div>
+  <div class="wrap foot-in">
+    <a class="brand" href="#top" aria-label="Koveroz">
+      <svg viewBox="36 38 80 74" aria-hidden="true"><use href="#k-top"/><use href="#k-bot"/></svg>
+      <span>Koveroz</span>
+    </a>
+    <p>© <span id="year">2026</span> Koveroz. <span data-t="foot.made">Сайт написан вручную.</span></p>
+    <a class="totop" href="#top" data-t="foot.top">Наверх</a>
   </div>
 </footer>
 
-<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+<a class="dock wa-link" id="dock" href="https://wa.me/77028069558" target="_blank" rel="noopener" data-t="dock">Написать в WhatsApp</a>
+<div class="toasts" id="toasts" aria-live="polite"></div>
 
 <script src="assets/data.js"></script>
 <script src="assets/app.js"></script>
